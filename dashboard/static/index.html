@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>RingTrace AI • Investigations</title>
+    <link rel="stylesheet" href="/style.css" />
+    <script defer src="/app.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="wrap bar">
+        <div class="brand">
+          <svg
+            width="34"
+            height="34"
+            viewBox="0 0 36 36"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2.7"
+          >
+            <circle
+              cx="17"
+              cy="18"
+              r="13"
+              stroke-dasharray="57 25"
+              transform="rotate(42 17 18)"
+            />
+            <path d="M10 23L16 14L23 21L30 10" />
+            <g fill="currentColor" stroke="none">
+              <circle cx="10" cy="23" r="3" />
+              <circle cx="16" cy="14" r="3" />
+              <circle cx="23" cy="21" r="3" />
+              <circle cx="30" cy="10" r="3" />
+            </g></svg
+          >RingTrace <b>AI</b>
+        </div>
+        <nav>
+          <button data-tab="rings">Investigations</button
+          ><button data-tab="apps">Applications</button
+          ><button data-tab="metrics">Performance</button>
+        </nav>
+        <div class="status"><span></span> Phase 5C <i>·</i> Local</div>
+        <button
+          id="help"
+          aria-label="How to read this dashboard"
+          title="Dashboard guide"
+        >
+          ?
+        </button>
+      </div>
+    </header>
+    <main class="wrap">
+      <div class="heading">
+        <div>
+          <h1 id="title">Ring investigations</h1>
+          <div id="subtitle"></div>
+        </div>
+        <div class="actions" id="actions">
+          <select id="dataset" aria-label="Select dataset">
+            <option value="cases">Synthetic cases</option>
+          </select>
+          <button id="download">Export scores</button
+          ><button id="upload" class="primary">Upload CSV</button>
+        </div>
+      </div>
+      <section id="stats"></section>
+      <div id="stage"><div class="empty">Loading Phase 5C…</div></div>
+    </main>
+    <dialog id="dialog"><div id="content"></div></dialog>
+    <div id="toast" role="status" hidden></div>
+    <div id="busy" hidden>
+      <div><span class="spin"></span>Analysing applications with Phase 5C…</div>
+    </div>
+  </body>
+</html>
